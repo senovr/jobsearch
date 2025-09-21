@@ -7,11 +7,11 @@ API keys, and other environment variables.
 
 import os
 from typing import Optional
-from pydantic import BaseSettings, Field
+from pydantic import Field, BaseModel
 from functools import lru_cache
 
 
-class Settings(BaseSettings):
+class Settings(BaseModel):
     """Application settings loaded from environment variables."""
     
     # Application Configuration

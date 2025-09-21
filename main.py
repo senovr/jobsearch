@@ -22,7 +22,7 @@ def main():
     try:
         # Import database initialization
         from src.db import initialize_database, test_connection, get_connection_info
-        from src.core.config import validate_configuration
+        from src.core.simple_config import validate_configuration
         
         # Validate configuration
         config_status = validate_configuration()

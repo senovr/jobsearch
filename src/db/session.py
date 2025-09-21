@@ -11,7 +11,7 @@ from contextlib import contextmanager
 from typing import Generator
 import logging
 
-from src.core.config import get_database_url, is_database_configured
+from src.core.simple_config import get_settings, is_database_configured, get_database_url
 from src.models.orm_models import Base
 
 logger = logging.getLogger(__name__)
@@ -128,7 +128,8 @@ def test_connection() -> bool:
     """Test database connection."""
     try:
         with get_db_session() as session:
-            session.execute("SELECT 1")
+            from sqlalchemy import text
+            session.execute(text("SELECT 1"))
         logger.info("Database connection test successful")
         return True
     except Exception as e:
