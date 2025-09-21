@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "nautex": {
+      "command": "uvx",
+      "args": [
+        "nautex",
+        "mcp"
+      ],
+      "cwd": "C:\\Users\\Sergey\\Desktop\\jobsearch"
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    }
+  }
+}
